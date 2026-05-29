@@ -1,0 +1,11 @@
+# Build artifacts (OrcaSlicer-derived build added in Phase 4)
+build/
+dist/
+*.o
+*.obj
+*.so
+*.a
+.DS_Store
+.env
+.env.*
+!.env.example
